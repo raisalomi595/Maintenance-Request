@@ -1,0 +1,45 @@
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: #0f172a;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+.logo {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu-item {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: white;
+  color: black;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.menu-item.active {
+  background: #e2e8f0;
+}
+
+.chat-btn {
+  margin-top: auto;
+  background: #2563eb;
+  padding: 15px;
+  border-radius: 50%;
+  text-align: center;
+}
